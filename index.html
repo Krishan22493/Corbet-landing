@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Corbet - Premium clothing for the modern soul. Discover timeless pieces crafted with passion." />
+  <title>Corbet — Wear Your Story</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Promo Bar -->
+  <div class="promo-bar">
+    <div class="promo-track">
+      <span>Free shipping on orders above $99</span>
+      <span>•</span>
+      <span>Summer Collection 2026 — Now Live</span>
+      <span>•</span>
+      <span>Use code <strong>CORBET10</strong> for 10% off</span>
+      <span>•</span>
+      <span>Free shipping on orders above $99</span>
+      <span>•</span>
+      <span>Summer Collection 2026 — Now Live</span>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-mark">C</span>
+        <span class="logo-text">CORBET</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#collections">Collections</a>
+        <a href="#products">Shop</a>
+        <a href="#about">About</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" aria-label="Search" id="searchBtn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        </button>
+        <button class="icon-btn" aria-label="Wishlist">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.29 1.51 4.04 3 5.5l7 7Z"/></svg>
+        </button>
+        <button class="icon-btn cart-btn" aria-label="Cart" id="cartBtn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <span class="eyebrow">SS '26 Collection</span>
+      <h1 class="hero-title">
+        <span class="line">Wear Your</span>
+        <span class="line italic">Story.</span>
+      </h1>
+      <p class="hero-subtitle">
+        Crafted for those who dare to define themselves. Discover timeless silhouettes,
+        premium fabrics, and a wardrobe built to last.
+      </p>
+      <div class="hero-cta">
+        <a href="#products" class="btn btn-primary">Shop Collection</a>
+        <a href="#about" class="btn btn-ghost">Our Story →</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>50K+</strong><span>Happy customers</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>4.9★</strong><span>Average rating</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>120+</strong><span>Countries shipped</span></div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Featured Collections -->
+  <section class="collections" id="collections">
+    <div class="section-header">
+      <span class="eyebrow dark">Curated Edits</span>
+      <h2>Featured Collections</h2>
+      <p>Each collection tells a story. Find the one that speaks to you.</p>
+    </div>
+
+    <div class="collection-grid">
+      <article class="collection-card large" data-collection="urban">
+        <div class="collection-image" style="background: linear-gradient(135deg,#1a1a1a 0%,#3d3d3d 100%);"></div>
+        <div class="collection-info">
+          <span>01 — Lifestyle</span>
+          <h3>Urban Essentials</h3>
+          <p>Streetwear redefined for the city wanderer.</p>
+          <a href="#products" class="link-arrow">Explore →</a>
+        </div>
+      </article>
+
+      <article class="collection-card" data-collection="minimal">
+        <div class="collection-image" style="background: linear-gradient(135deg,#e8dfd3 0%,#c9b8a3 100%);"></div>
+        <div class="collection-info">
+          <span>02 — Minimal</span>
+          <h3>Soft Linen</h3>
+          <p>Effortless. Elegant. Eternal.</p>
+          <a href="#products" class="link-arrow">Explore →</a>
+        </div>
+      </article>
+
+      <article class="collection-card" data-collection="active">
+        <div class="collection-image" style="background: linear-gradient(135deg,#2c4a3e 0%,#5a7d6f 100%);"></div>
+        <div class="collection-info">
+          <span>03 — Performance</span>
+          <h3>Active Edit</h3>
+          <p>Engineered for movement.</p>
+          <a href="#products" class="link-arrow">Explore →</a>
+        </div>
+      </article>
+
+      <article class="collection-card wide" data-collection="evening">
+        <div class="collection-image" style="background: linear-gradient(135deg,#4a2545 0%,#7a3d6f 100%);"></div>
+        <div class="collection-info">
+          <span>04 — Evening</span>
+          <h3>Midnight Tales</h3>
+          <p>For nights worth remembering.</p>
+          <a href="#products" class="link-arrow">Explore →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section class="products" id="products">
+    <div class="section-header">
+      <span class="eyebrow dark">Best Sellers</span>
+      <h2>Trending Now</h2>
+      <p>The pieces our community can't stop talking about.</p>
+    </div>
+
+    <div class="filter-tabs" id="filterTabs">
+      <button class="filter-tab active" data-filter="all">All</button>
+      <button class="filter-tab" data-filter="men">Men</button>
+      <button class="filter-tab" data-filter="women">Women</button>
+      <button class="filter-tab" data-filter="accessories">Accessories</button>
+    </div>
+
+    <div class="product-grid" id="productGrid">
+      <!-- Products injected by JS -->
+    </div>
+
+    <div class="products-cta">
+      <a href="#" class="btn btn-dark">View All Products</a>
+    </div>
+  </section>
+
+  <!-- About / Brand Story -->
+  <section class="about" id="about">
+    <div class="about-grid">
+      <div class="about-visual">
+        <div class="about-image"></div>
+        <div class="about-badge">
+          <strong>Est. 2018</strong>
+          <span>Crafted with intention</span>
+        </div>
+      </div>
+      <div class="about-text">
+        <span class="eyebrow dark">Our Philosophy</span>
+        <h2>Clothing as a craft, not a commodity.</h2>
+        <p>
+          Corbet was born from a simple belief: what you wear should reflect who you are
+          becoming. Every thread, every seam, every cut is a deliberate decision. We work
+          with small-batch ateliers and source materials from heritage mills across Italy,
+          Japan, and Portugal.
+        </p>
+        <p>
+          We don't chase trends. We chase timelessness — pieces you'll reach for in five
+          years, not five weeks.
+        </p>
+        <ul class="about-pillars">
+          <li><strong>01.</strong> Sustainable sourcing</li>
+          <li><strong>02.</strong> Ethical manufacturing</li>
+          <li><strong>03.</strong> Lifetime repairs</li>
+          <li><strong>04.</strong> Carbon-neutral shipping</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials" id="testimonials">
+    <div class="section-header light">
+      <span class="eyebrow">Loved by thousands</span>
+      <h2>What our community says</h2>
+    </div>
+
+    <div class="testimonial-slider">
+      <div class="testimonial-track" id="testimonialTrack">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"The fit is unreal. I've never owned anything that drapes this well. Corbet has redefined my wardrobe."</p>
+          <div class="reviewer">
+            <div class="avatar" style="background:#d4a574;">A</div>
+            <div><strong>Aria Chen</strong><span>New York, USA</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Quality you can feel the moment you unbox. The linen shirt has become my summer uniform."</p>
+          <div class="reviewer">
+            <div class="avatar" style="background:#7a9b76;">M</div>
+            <div><strong>Marcus Bell</strong><span>London, UK</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Sustainable, stylish, and made to last. Corbet is what every clothing brand should aspire to be."</p>
+          <div class="reviewer">
+            <div class="avatar" style="background:#c98484;">S</div>
+            <div><strong>Sofia Romano</strong><span>Milan, Italy</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"I've ordered five pieces. Every single one is a winner. The customer service is just as premium as the clothes."</p>
+          <div class="reviewer">
+            <div class="avatar" style="background:#6b7fa3;">J</div>
+            <div><strong>James Okafor</strong><span>Lagos, Nigeria</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slider-controls">
+        <button class="slider-btn" id="prevBtn" aria-label="Previous">←</button>
+        <button class="slider-btn" id="nextBtn" aria-label="Next">→</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter" id="contact">
+    <div class="newsletter-container">
+      <div class="newsletter-content">
+        <span class="eyebrow dark">Join the Circle</span>
+        <h2>Be the first to know.</h2>
+        <p>Early access to new drops, members-only edits, and 10% off your first order.</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="Enter your email" required id="emailInput" />
+          <button type="submit" class="btn btn-dark">Subscribe</button>
+        </form>
+        <p class="form-message" id="formMessage"></p>
+        <small>By subscribing, you agree to our Privacy Policy. Unsubscribe anytime.</small>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo footer-logo">
+          <span class="logo-mark">C</span>
+          <span class="logo-text">CORBET</span>
+        </a>
+        <p>Wear your story. Crafted in small batches, made to last.</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.4A4 4 0 1 1 12.6 8 4 4 0 0 1 16 11.4z"/><line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/></svg>
+          </a>
+          <a href="#" aria-label="Twitter">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
+          </a>
+          <a href="#" aria-label="Pinterest">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 12s2 4 4 4 4-2 4-4-2-4-4-4-4 2-4 4z"/></svg>
+          </a>
+          <a href="#" aria-label="TikTok">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <a href="#">New Arrivals</a>
+        <a href="#">Best Sellers</a>
+        <a href="#">Men</a>
+        <a href="#">Women</a>
+        <a href="#">Accessories</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Help</h4>
+        <a href="#">Shipping</a>
+        <a href="#">Returns</a>
+        <a href="#">Size Guide</a>
+        <a href="#">Care Guide</a>
+        <a href="#">Contact Us</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="#">Our Story</a>
+        <a href="#">Sustainability</a>
+        <a href="#">Press</a>
+        <a href="#">Careers</a>
+        <a href="#">Stockists</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Corbet Atelier. All rights reserved.</span>
+      <div class="footer-legal">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Cookies</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3>Your Bag</h3>
+      <button class="cart-close" id="cartClose" aria-label="Close">×</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <p class="cart-empty">Your bag is empty.</p>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Subtotal</span>
+        <strong id="cartTotal">$0.00</strong>
+      </div>
+      <button class="btn btn-dark btn-block">Checkout</button>
+      <small>Shipping & taxes calculated at checkout.</small>
+    </div>
+  </aside>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
